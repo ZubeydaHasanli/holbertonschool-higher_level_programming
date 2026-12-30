@@ -8,7 +8,7 @@ if count == 1:
 elif count == 0:
     print("{} argument.".format(count))
 else:
-    print("{} arguments".format(count))
+    print("{} arguments:".format(count))
 
 if __name__ == "__main__":
     for i in range(1, len(argv)):
